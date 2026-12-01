@@ -1,250 +1,126 @@
-           Weather Temperature Prediction Using SimpleRNN
+            ## Diabetes Progression Prediction using ANN ##
+#Project Overview
 
-##Project Overview
+This project uses an Artificial Neural Network (ANN) to predict diabetes disease progression using the Scikit-learn Diabetes dataset.
 
+The main objective is to build, train, evaluate, and compare two ANN models.
 
-This project uses a Simple Recurrent Neural Network (SimpleRNN) to predict the next day's 
+#Dataset
+Dataset: Scikit-learn Diabetes Dataset
 
-average temperature based on previous weather data.
+Total Records: 442
 
+Input Features: 10
 
-The model uses the past 7 days of temperature, humidity, and wind speed data to predict 
+Target: Diabetes Progression
 
-temperature.
+Problem Type: Regression
 
+#Technologies Used
+Python
 
+NumPy
 
-##Dataset
+Pandas
 
+Matplotlib
 
+Seaborn
 
-File name: weather_daily.csv
+Scikit-learn
 
+TensorFlow / Keras
 
+Jupyter Notebook
 
-Selected city: Thiruvananthapuram
+#Technologies Used
 
+Python
 
+NumPy
 
-Input features:
+Pandas
 
+Matplotlib
 
+Seaborn
 
- .Average Temperature
+Scikit-learn
 
+TensorFlow / Keras
 
+Jupyter Notebook
 
-  .Relative Humidity
+ #Project Workflow
+Import required libraries
 
+Load the diabetes dataset
 
+Data preprocessing
 
-  .Maximum Wind Speed
+Exploratory Data Analysis (EDA)
 
+Train-test split
 
+Feature and target scaling
 
-Target: Next day's Average Temperature
+Build the Base ANN Model
 
+Train the Base Model
 
+Evaluate the Base Model
 
-##Technologies Used
+Build the Improved ANN Model
 
+Train and evaluate the Improved Model
 
+Compare both models
 
-.Python
+Final conclusion
 
+ # Model Performance
+Metric Base Model Improved Model
 
+MSE 2559.8018 2741.7063
 
-.Pandas
+RMSE 50.5945 52.3613
 
+MAE 39.1625 40.0285
 
+R2 Score 0.5169 0.4825
 
-.NumPy
+     #Model Performance
+Metric Base Model Improved Model
 
+MSE 2559.8018 2741.7063
 
+RMSE 50.5945 52.3613
 
-.Matplotlib
+MAE 39.1625 40.0285
 
+R2 Score 0.5169 0.4825
 
+   #Result
+The Base ANN Model performed better than the Improved ANN Model across all four evaluation metrics.
 
-.Scikit-learn
+The Base Model achieved a higher R2 Score and lower error values.
 
+#Learning Outcomes
 
+Data loading and preprocessing
 
-.TensorFlow / Keras
+Exploratory Data Analysis
 
+Data scaling
 
+Artificial Neural Networks
 
-.Jupyter Notebook
+Model training and evaluation
 
+Model comparison
 
+    #Project Files
+Diabetes_Progression_Prediction.ipynb – Jupyter Notebook containing the complete project.
 
-##Project Workflow
-
-
-
-1.Loaded and explored the weather dataset.
-
-
-
-2.Checked missing values.
-
-
-
-3.Selected Thiruvananthapuram city data.
-
-
-
-4.Sorted data by date.
-
-
-
-5.Applied MinMaxScaler for data normalization.
-
-
-
-6.Created 7-day input sequences.
-
-
-
-7.Split the data into training, validation, and testing sets.
-
-
-
-8.Built a SimpleRNN model with 64 units.
-
-
-
-9.Added Dropout and Dense layers.
-
-
-
-10.Trained the model for 50 epochs.
-
-
-
-11.Evaluated model performance.
-
-
-
-12.Forecasted the next 7 days' temperature.
-
-
-
-##Model Architecture
-
-
-
-.Input Layer: 7 time steps, 3 features
-
-
-
-.SimpleRNN: 64 units
-
-
-
-.Dropout: 0.2
-
-
-
-.Dense: 1 output neuron
-
-
-
-##Model Performance
-
-
-
-#Evaluation Metric
-
-
-
-RMSE   0.5423 °C
-
-
-
-MAE   0.4256 °C
-
-
-
-R² Score  0.6958
-
-
-
-##Next 7 Days Temperature Forecast
-
-
-
-The model generated temperature predictions for the next 7 days.
-
-
-
-.Day 1: 26.75 °C
-
-
-
-.Day 2: 26.79 °C
-
-
-
-.Day 3: 26.80 °C
-
-
-
-.Day 4: 26.74 °C
-
-
-
-.Day 5: 26.72 °C
-
-
-
-.Day 6: 26.76 °C
-
-
-
-.Day 7: 26.75 °C
-
-
-
-Note: Future humidity and wind speed values were assumed to remain at their last observed values for forecasting.
-
-
-
-
-##Conclusion
-
-
-
-The SimpleRNN model was successfully developed and trained to predict daily average temperature using historical weather data. The model achieved an RMSE of 0.5423 °C, an MAE of 0.4256 °C, and an R² score of 0.6958.
-
-
-
-This project demonstrates how Recurrent Neural Networks can be used for time-series weather forecasting.
-
-
-
-#How to Run
-
-
-
-1.Install the required Python libraries.
-
-
-
-2.Place weather_daily.csv in the notebook folder.
-
-
-
-3.Open the Jupyter Notebook.
-
-
-
-4.Run all cells in sequence.
-
-
-
-#nstall Libraries
-
-
-
-pip install pandas numpy matplotlib scikit-learn tensorflow
+    #Conclusion
+This project helped me understand how to build and evaluate Artificial Neural Network models for a regression problem using Python and TensorFlow/Keras.
